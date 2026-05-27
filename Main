@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your Name | Data Analytics Portfolio</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f5f7fa;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: #1f2937;
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    nav {
+      background: white;
+      padding: 15px;
+      text-align: center;
+      border-bottom: 1px solid #ddd;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #1f2937;
+      font-weight: bold;
+    }
+
+    section {
+      max-width: 1000px;
+      margin: 50px auto;
+      padding: 0 20px;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+      color: #1f2937;
+    }
+
+    .about-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+      align-items: center;
+    }
+
+    .about-container img {
+      width: 220px;
+      border-radius: 10px;
+    }
+
+    .skills {
+      margin-top: 20px;
+    }
+
+    .skills span {
+      display: inline-block;
+      background: #e5e7eb;
+      padding: 10px 15px;
+      margin: 5px;
+      border-radius: 5px;
+      font-size: 0.95rem;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .project-card {
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+      text-align: center;
+    }
+
+    .project-card h3 {
+      margin-bottom: 10px;
+      color: #111827;
+    }
+
+    .coming-soon {
+      color: #2563eb;
+      font-weight: bold;
+    }
+
+    .contact {
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      background: #1f2937;
+      color: white;
+      margin-top: 50px;
+    }
+
+    @media (max-width: 768px) {
+      .about-container {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HERO SECTION -->
+  <header>
+    <h1>Your Name</h1>
+    <p>
+      Aspiring Data Analyst passionate about transforming data into meaningful insights.
+      Skilled in SQL, Excel, and data visualization with a goal of helping businesses
+      make smarter decisions through analytics.
+    </p>
+  </header>
+
+  <!-- NAVIGATION -->
+  <nav>
+    <a href="#about">About Me</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- ABOUT SECTION -->
+  <section id="about">
+    <h2>About Me</h2>
+
+    <div class="about-container">
+
+      <!-- Replace with your real image -->
+      <img src="https://via.placeholder.com/220"
+           alt="Professional Headshot">
+
+      <div>
+        <p>
+          Hello! I'm a data analytics student building skills in SQL, Excel,
+          data visualization, and business intelligence. I enjoy solving problems,
+          analyzing trends, and creating dashboards that communicate insights clearly.
+        </p>
+
+        <p style="margin-top:15px;">
+          My goal is to begin a career in data analytics where I can use data-driven
+          thinking to support decision-making and business growth.
+        </p>
+
+        <div class="skills">
+          <span>SQL</span>
+          <span>Excel</span>
+          <span>Power BI</span>
+          <span>Tableau</span>
+          <span>Python</span>
+          <span>Data Visualization</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PROJECTS SECTION -->
+  <section id="projects">
+    <h2>Projects</h2>
+
+    <div class="projects">
+
+      <div class="project-card">
+        <h3>SQL Project</h3>
+        <p class="coming-soon">Coming Soon</p>
+      </div>
+
+      <div class="project-card">
+        <h3>Capstone Project</h3>
+        <p class="coming-soon">Coming Soon</p>
+      </div>
+
+      <div class="project-card">
+        <h3>Excel Project</h3>
+        <p class="coming-soon">Coming Soon</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact">
+    <h2>Contact Information</h2>
+
+    <div class="contact">
+      <p>
+        <strong>Email:</strong>
+        yourname@email.com
+      </p>
+
+      <p style="margin-top:15px;">
+        <strong>LinkedIn:</strong>
+        <a href="https://www.linkedin.com/in/yourlinkedin/"
+           target="_blank">
+          linkedin.com/in/yourlinkedin
+        </a>
+      </p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Your Name | Data Analytics Portfolio</p>
+  </footer>
+
+</body>
+</html>
